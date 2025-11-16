@@ -1,0 +1,16 @@
+/* Ví dụ một số quy tắc CSS cho giao diện */
+.table th, .table td {
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
+
+#resultTable {
+    margin-top: 20px;
+}
+
+#keyword {
+    margin-bottom: 20px;
+}
